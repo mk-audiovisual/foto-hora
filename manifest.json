@@ -25,11 +25,11 @@
       "type": "image/png"
     }
   ],
-  "id": "/foto-hora/",
+  "id": "./",
   "name": "Foto com Hora",
-  "scope": "/foto-hora/",
+  "scope": "./",
   "short_name": "Foto com Hora",
-  "start_url": "/foto-hora/",
+  "start_url": "./index.html",
   "theme_color": "#111111",
   "prefer_related_applications": false,
   "related_applications": [
